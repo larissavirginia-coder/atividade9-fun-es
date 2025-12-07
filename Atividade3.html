@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 3</title>
+</head>
+<body>
+    <script>
+        function situacao_compra(saldo,compra){
+            if (saldo >= compra){
+                alert("Compra aprovada =)")
+            } 
+            else {
+                alert("Compra reprovada. Não há saldo suficiente =(")
+            }
+        }
+        let s = prompt('Digite seu saldo:')
+        let t = prompt('Digite o valor da compra desejada:')
+        situacao_compra(s,t)
+    </script>
+</body>
+</html>
